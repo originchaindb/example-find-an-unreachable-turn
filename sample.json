@@ -1,0 +1,18 @@
+[
+  {
+    "id": "Start",
+    "leads_to": "Bridge"
+  },
+  {
+    "id": "Bridge",
+    "leads_to": "End"
+  },
+  {
+    "id": "End",
+    "leads_to": null
+  },
+  {
+    "id": "Bonus",
+    "leads_to": null
+  }
+]
