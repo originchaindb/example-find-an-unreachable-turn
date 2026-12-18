@@ -1,6 +1,6 @@
 # Find an unreachable turn
 
-**Board game design** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3207) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-an-unreachable-turn)
+**Board game design** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3207)
 
 **Which square has no way in?** A board game designer added a bonus tile, but nobody ever lands there. A missing incoming arrow can explain why.
 
